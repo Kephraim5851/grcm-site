@@ -1,0 +1,57 @@
+/* One stylesheet for the whole site. Colours and sizes follow the Slant design tokens. */
+:root {
+  --ground: #EEF1F3;
+  --card: #FFFFFF;
+  --ink: #1E262E;
+  --ink-quiet: #5E6A75;
+  --hairline: #D5DBE0;
+  --link: #D91E22;
+  --note: #FBF1DC;
+  --focus: #1E262E;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #1E262E;
+    --card: #29333D;
+    --ink: #EEF1F3;
+    --ink-quiet: #9AA6B1;
+    --hairline: #3A4652;
+    --link: #FF6B6E;
+    --note: #33280F;
+    --focus: #FFFFFF;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 17px/1.55 Barlow, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.page { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+header.site { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-bottom: 1.5rem; }
+header.site .name { font-weight: 700; font-size: 1.125rem; color: var(--ink); text-decoration: none; }
+nav a { margin-left: 1rem; }
+nav a:first-child { margin-left: 0; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+h1 { font-size: 1.75rem; line-height: 1.15; margin: 1rem 0 0.75rem; }
+h2 { font-size: 1.25rem; line-height: 1.2; margin: 2rem 0 0.5rem; }
+h3 { font-size: 1rem; margin: 1.25rem 0 0.25rem; }
+p, ul, ol { margin: 0 0 1rem; }
+li { margin-bottom: 0.35rem; }
+.quiet { color: var(--ink-quiet); }
+.card { background: var(--card); border: 1px solid var(--hairline); border-radius: 16px; padding: 1.25rem; margin: 1.25rem 0; }
+.note { background: var(--note); border-radius: 14px; padding: 0.85rem 1rem; margin: 1rem 0 1.5rem; }
+.wordmark { display: block; width: 15rem; max-width: 70%; height: auto; margin: 0.5rem 0 1rem; }
+.wordmark.dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  .wordmark.light { display: none; }
+  .wordmark.dark { display: block; }
+}
+.table-wrap { overflow-x: auto; margin: 0 0 1rem; }
+table { border-collapse: collapse; width: 100%; min-width: 30rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.6rem 0.75rem 0.6rem 0; border-bottom: 1px solid var(--hairline); }
+th { font-weight: 600; }
+footer.site { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--hairline); font-size: 0.9rem; color: var(--ink-quiet); }
