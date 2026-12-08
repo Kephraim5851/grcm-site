@@ -19,31 +19,47 @@
   </header>
   <main>
     <h1>Slant privacy policy</h1>
-    <p class="note"><strong>Draft.</strong> This policy has not had its final review yet. It describes Slant 1.0, which has no account and no server. Draft of December 7, 2026.</p>
+    <p class="note"><strong>Draft.</strong> This policy has not had its final review yet.</p>
+
+    <h2>About this policy</h2>
+    <p>Last updated December 8, 2026. This policy covers Slant 1.0: the phone app and its watch apps.</p>
 
     <h2>What Slant stores</h2>
-    <p>Everything you log or record stays on your phone: sessions, routes, places, your profile and goals, your pre-session readings, and the personal values the app works out from your own data. There is no account and no server. Deleting the app, or choosing Delete all data in Settings, removes all of it. Export makes a file you own and can take anywhere.</p>
+    <p>Everything you log or record stays on your phone: sessions, routes, places, your profile and goals, your pre-session readings, and the personal values the app works out from your own data. There is no account, and we run no server. Deleting the app, or choosing Delete all data under You, then Your data, removes all of it. Export makes a file you own and can take anywhere.</p>
     <p>The watch apps keep a session on the watch only while it records. When it ends, the watch saves it as a workout in the watch's own health store and passes it to your phone over the watch's own link. Nothing goes to a server.</p>
+    <p>If your phone's own backup is turned on (iCloud Backup on the iPhone, Google's backup on Android), the phone includes the app's data in that backup, under your own Apple or Google account. We cannot see it. A copy already in a backup may stay there after you delete the app or its data. You manage backups in your phone's settings.</p>
 
     <h2>What leaves your phone, and to whom</h2>
-    <p>The app calls a few free services. Each one sees your phone's internet address, and some see a little more, listed here. None of them receives your name, your sessions or your readings.</p>
-    <div class="table-wrap">
-    <table>
-      <thead>
-        <tr><th scope="col">Service</th><th scope="col">What it receives</th><th scope="col">When</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Google Maps and Places</td><td>Map areas you view; the words you type in a place search and the place you pick</td><td>While a map is open or you search for a place</td></tr>
-        <tr><td>openrouteservice</td><td>The start and end points of a route you ask for</td><td>When you build a route</td></tr>
-        <tr><td>MET Norway</td><td>Your location rounded to about 1 km</td><td>When the app checks the forecast for your next outdoor runs and rides, and at the start and end of an outdoor session</td></tr>
-        <tr><td>Terrain Tiles on AWS</td><td>The map areas your runs and courses cross</td><td>When a run or course needs elevation</td></tr>
-        <tr><td>The race catalog host (GitHub Pages)</td><td>Nothing but the request</td><td>At most once a day, to check for a newer catalog</td></tr>
-      </tbody>
-    </table>
-    </div>
+    <p>The app calls a few outside services. Each one sees your phone's internet address, and some receive a little more, listed here. None of them receives your name, your readings, or the numbers of any session.</p>
+    <p><strong>Google Maps and Places:</strong> the map areas you view, the words you type in a place search, your area rounded to about 1 km to rank the results, and the place you pick. This happens while a map is open or you search for a place. Once a day the app also checks that Google's service is working, and that check carries nothing about you.</p>
+    <p><strong>Google's map code:</strong> the map on the iPhone and on Android is drawn by Google's own code. While a map is on screen it collects some data by itself: crash and performance reports, a device identifier, an identifier Google sets, and how the map is used. Google uses these for its own analytics and to run the map. Slant gives Google no name or account for you.</p>
+    <p><strong>openrouteservice, run by HeiGIT:</strong> the points of a route the app builds for you, which are its start, its end and any points you place. The start can be where you are or a saved place such as Home. When you tap Re-route on a route you are following, it receives where you are. It receives the words you type in a place search when Google's search isn't available, with your area rounded to about 1 km. It also receives the point of a place you arrive at, so the app can name it.</p>
+    <p><strong>MET Norway, for weather:</strong> a location rounded to about 1 km. That is where an outdoor session starts and ends. It is your saved Home, or the start of your latest outdoor run, when the app checks the forecast for your next outdoor runs and rides. It is the place of a race when you open its guide in its last 10 days.</p>
+    <p><strong>Terrain Tiles on AWS, for elevation:</strong> the map areas your routes, runs and courses cross, when one of them needs its hills measured.</p>
+    <p><strong>The race catalog host (GitHub Pages):</strong> nothing but the request, at most once a day, to check for a newer catalog.</p>
+    <p><strong>A ring maker's service, if you connect a ring:</strong> your sign-in with that maker, to fetch your own data from it.</p>
+    <p><strong>Google Analytics for Firebase:</strong> usage data, unless you turn it off. The next section says what.</p>
+
+    <h2>Usage analytics</h2>
+    <p>The phone app sends usage data to Google Analytics for Firebase, a Google service, so we can see which parts of the app get used. The watch apps send none.</p>
+    <p>What the app sends comes from a short fixed list. It sends the name of each screen you open. It also sends a note when you do one of these: log a session (with its sport, and whether it was logged by hand, recorded on the phone or recorded on a watch), set a goal (with the kind of goal), plan a route (loop or one way), make an export (backup or CSV), restore a backup, start injury mode, or link a watch (Apple Watch or Galaxy Watch).</p>
+    <p>Google's code adds some things by itself: an identifier for this copy of the app, an identifier for the installation, details of your device and the app such as the model, the system version and the app version, a rough location worked out from your phone's internet address, when the app is first opened and how long it is in use, and diagnostic data about how Google's code is working.</p>
+    <p>Analytics never receives the numbers of a session or any measurement of you: no distance, time, pace, heart rate, sleep, weight or reading. It never receives a place, a route, a race's name or anything you type. Nothing read from Apple Health or Health Connect goes to it, and a workout brought in from them is not counted at all.</p>
+    <p>No advertising identifier is collected, and nothing tracks you across other companies' apps or websites. The app gives Google no name, account or user ID for you.</p>
+    <p>To turn it off, go to You, then Your data, and switch off Share usage data. The app then sends nothing more. The switch is on when the app is first installed.</p>
+    <p>Google keeps the events for 2 months. It keeps what it holds about this copy of the app, such as its identifier, for up to 14 months. Counts that identify no one are kept longer.</p>
+
+    <h2>Location</h2>
+    <p>The app reads your location while an outdoor session is recording, to measure its distance, its pace or speed, and its route. On the iPhone, the app may ask to keep measuring with the screen off. On Android, it records through a notification that shows while a session records.</p>
+    <p>When no session is recording, the app reads your location only for a route or a place search you start yourself.</p>
+    <p>During a session the app also reads the phone's step counter, to measure the session when there is no GPS, such as on a treadmill.</p>
 
     <h2>Health and device data</h2>
-    <p>With your permission, the app reads from Apple Health or Health Connect, a paired heart-rate strap, a paired bike speed and cadence sensor, and a ring you connect. You choose each data type on the phone's own permission screen, and you can turn any of them off there. Health Connect asks again for each run's route, on its own screen, and the app never asks twice for a route you refused. What the app reads stays on the phone. A ring connection goes through the maker's sign-in, and that maker's own policy covers what it keeps.</p>
+    <p>With your permission, the app reads from Apple Health or Health Connect, a paired heart-rate strap, a paired bike speed and cadence sensor, and a ring you connect. You choose each data type on the phone's own permission screen, and you can turn any of them off there. Health Connect asks again for each run's route, on its own screen, and the app never asks twice for a route you refused. What the app reads stays on the phone. A ring connection goes through the maker's sign-in, and that maker's own policy covers what it keeps. The sign-in stays in the phone's secure storage until you remove the ring under You, then Devices.</p>
+    <p>From Apple Health or Health Connect the app reads only the types you allow. It reads workouts, with their distance, route, heart rate, speed and calories, so a session recorded by a watch or another app counts in your training and is not logged twice. It reads steps, for all-day movement and for sessions with no GPS. It reads sleep, resting heart rate and heart rate variability, for the morning readiness check. It reads body weight, to show it on the Body page. The first time you connect, it reads back about six months of workouts, so the plan starts from your real training.</p>
+    <p>A watch's speed comes in with an imported workout. The app uses it on that session's report, for the time at each pace and, when the workout has no route, its splits. The workout's active calories are shown on its report. Body weight is shown with its change over 30 and 90 days and a BMI, which the phone works out from the height you set in the app. Weight is used for nothing else.</p>
+    <p>If you turn on Fill from Health for one of your pre-session readings (Readings 1–3), the app also reads that one measurement, so a value taken in the hour before a session goes beside that session. It is off until you turn it on, and the phone's own permission screen names the measurement.</p>
+    <p>All of this is stored only on your phone, in the app's own storage, and in your phone's own backup if you have that turned on. It is protected by the phone's lock and encryption, and the app adds no encryption of its own. It is shared with no one: not with us, not with advertisers and not with analytics. The app keeps it until you delete it, with Delete all data under You, then Your data, or by removing the app. The phone app writes nothing to Apple Health or Health Connect.</p>
     <p>While you record a session, the watch app reads your heart rate, location and motion, and for a swim or a ride the distance, strokes, cadence and speed the watch measures. During the session the watch sends its live numbers to your phone when the phone is in reach, so the phone can show them. Neither keeps those live numbers; the finished workout is the record.</p>
     <p>With your permission, the app puts your planned sessions on a Slant calendar on the phone and uses only the start and end times of your other events, to catch a clash. It keeps nothing else about them, and nothing about them leaves the phone.</p>
 
@@ -51,7 +67,9 @@
     <p>Notifications are made and shown by your phone. Nothing is sent to us or to anyone else to deliver them. When you share a session, the app draws a picture of it on the phone and hands it to your phone's share sheet. The picture carries no name and no place, and where it goes is your choice.</p>
 
     <h2>What the app does not do</h2>
-    <p>It does not sell or share your data, run ads, use analytics, or send anything to an AI service. Crash reports reach us only through Apple's and Google's own opt-in reporting.</p>
+    <p>It does not sell your data, run ads, or send anything to an AI service. Crash reports reach us only through Apple's and Google's own opt-in reporting.</p>
+    <p>Data read from Apple Health or Health Connect is never used for advertising, never sold and never sent to analytics. Apple's and Google's rules require this permanently.</p>
+    <p>If any of this changes, the policy changes first and the app tells you.</p>
 
     <h2>Children</h2>
     <p>The app is not for anyone under 13, and we do not knowingly collect anything from them.</p>
