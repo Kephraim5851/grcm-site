@@ -76,6 +76,11 @@ STRUCTURAL_TERMS = [
     (r"\bdocs\.google\.com\b", 'doc-link', 'hosted doc link'),
 ]
 
+# The privacy policy names every kind of health data the app can read, as both stores ask of a
+# policy (the owner's decision, 2026-12-12). Its two copies, the app's and the website's, are the one
+# place a medical word may stand; every other rule still applies to them.
+POLICY_FILES = {"apps/mobile/src/features/youinjury/privacyPolicy.ts", "slant/privacy/index.html"}
+
 SKIP_DIRS = {".git", "build", "node_modules", "__pycache__", "Pods", ".expo", ".gradle"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -154,7 +159,10 @@ def scan_files(paths, hits):
         scan_path(path, hits)
         text = read_lines(path)
         if text is not None:
-            scan_text(path, text, hits)
+            found = []
+            scan_text(path, text, found)
+            policy = path.replace(os.sep, "/") in POLICY_FILES
+            hits.extend(h for h in found if not (policy and h[2] == "medical-word"))
 
 
 def scan_log(hits):
