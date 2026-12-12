@@ -9,6 +9,7 @@ There is no build step and no server.
 | Slant | `slant/index.html` |
 | Slant support | `slant/support/index.html` |
 | Slant privacy policy | `slant/privacy/index.html` |
+| Slant terms of use | `slant/terms/index.html` |
 | Not found | `404.html` |
 
 `assets/` holds the stylesheet and the Slant logo files. `.nojekyll` tells the host to serve the
@@ -30,10 +31,10 @@ custom domain.
    for the site's full address, pick "HTML file", download the file Google gives, put it at the
    root of this folder, commit and push, then press Verify. Keep the file in the tree afterwards.
 
-## Before publishing
+## The legal pages
 
-- The privacy policy is marked Draft at the top. Take the note out when the policy is final, and
-  set its date.
+- The privacy policy and the terms of use are published (2026-12-12). Each has a copy inside the
+  app with the same words: a change to one is a change to the other, and the date at the top moves.
 
 ## Checks
 
